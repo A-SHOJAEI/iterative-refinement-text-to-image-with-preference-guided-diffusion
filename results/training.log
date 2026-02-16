@@ -1,0 +1,124 @@
+2026-02-10 17:51:16 - preference_guided_diffusion - INFO - ============================================================
+2026-02-10 17:51:16 - preference_guided_diffusion - INFO - PREFERENCE-GUIDED DIFFUSION TRAINING
+2026-02-10 17:51:16 - preference_guided_diffusion - INFO - ============================================================
+2026-02-10 17:51:16 - preference_guided_diffusion - INFO - Configuration: configs/default.yaml
+2026-02-10 17:51:18 - preference_guided_diffusion - INFO - MLflow tracking enabled
+2026-02-10 17:51:18 - preference_guided_diffusion - INFO - Using device: cuda
+2026-02-10 17:51:18 - preference_guided_diffusion - INFO - Creating data loaders...
+2026-02-10 17:51:18 - preference_guided_diffusion - INFO - Loading Conceptual Captions train split...
+2026-02-10 17:51:21 - preference_guided_diffusion - INFO - Loaded 10000 samples
+2026-02-10 17:51:21 - preference_guided_diffusion - INFO - Loading Conceptual Captions validation split...
+2026-02-10 17:51:21 - preference_guided_diffusion - INFO - Loaded 1000 samples
+2026-02-10 17:51:21 - preference_guided_diffusion - INFO - Train batches: 625, Val batches: 63
+2026-02-10 17:51:21 - preference_guided_diffusion - INFO - Creating model...
+2026-02-10 17:51:21 - preference_guided_diffusion - INFO - Model parameters: 23,902,148
+2026-02-10 17:51:21 - preference_guided_diffusion - INFO - Preference guidance: True
+2026-02-10 17:51:21 - preference_guided_diffusion - INFO - Learning rate scheduler: CosineAnnealingLR
+2026-02-10 17:51:21 - preference_guided_diffusion - INFO - Trainer initialized. Device: cuda, AMP: True
+2026-02-10 17:51:21 - preference_guided_diffusion - INFO - Starting training...
+2026-02-10 17:51:21 - preference_guided_diffusion - INFO - Starting training for 100 epochs
+2026-02-13 16:46:12 - preference_guided_diffusion - INFO - ============================================================
+2026-02-13 16:46:12 - preference_guided_diffusion - INFO - PREFERENCE-GUIDED DIFFUSION TRAINING
+2026-02-13 16:46:12 - preference_guided_diffusion - INFO - ============================================================
+2026-02-13 16:46:12 - preference_guided_diffusion - INFO - Configuration: configs/default.yaml
+2026-02-13 16:46:14 - preference_guided_diffusion - INFO - MLflow tracking enabled
+2026-02-13 16:46:14 - preference_guided_diffusion - INFO - Using device: cuda
+2026-02-13 16:46:14 - preference_guided_diffusion - INFO - Creating data loaders...
+2026-02-13 16:46:14 - preference_guided_diffusion - INFO - Loading Conceptual Captions train split...
+2026-02-13 16:46:18 - preference_guided_diffusion - INFO - Loaded 10000 samples
+2026-02-13 16:46:18 - preference_guided_diffusion - INFO - Loading Conceptual Captions validation split...
+2026-02-13 16:46:19 - preference_guided_diffusion - INFO - Loaded 1000 samples
+2026-02-13 16:46:19 - preference_guided_diffusion - INFO - Train batches: 625, Val batches: 63
+2026-02-13 16:46:19 - preference_guided_diffusion - INFO - Creating model...
+2026-02-13 16:46:19 - preference_guided_diffusion - INFO - Model parameters: 23,902,148
+2026-02-13 16:46:19 - preference_guided_diffusion - INFO - Preference guidance: True
+2026-02-13 16:46:19 - preference_guided_diffusion - INFO - Learning rate scheduler: CosineAnnealingLR
+2026-02-13 16:46:19 - preference_guided_diffusion - INFO - Trainer initialized. Device: cuda, AMP: True
+2026-02-13 16:46:19 - preference_guided_diffusion - INFO - Starting training...
+2026-02-13 16:46:19 - preference_guided_diffusion - INFO - Starting training for 100 epochs
+2026-02-13 16:48:14 - preference_guided_diffusion - INFO - ============================================================
+2026-02-13 16:48:14 - preference_guided_diffusion - INFO - PREFERENCE-GUIDED DIFFUSION TRAINING
+2026-02-13 16:48:14 - preference_guided_diffusion - INFO - ============================================================
+2026-02-13 16:48:14 - preference_guided_diffusion - INFO - Configuration: configs/default.yaml
+2026-02-13 16:48:15 - preference_guided_diffusion - INFO - MLflow tracking enabled
+2026-02-13 16:48:15 - preference_guided_diffusion - INFO - Using device: cuda
+2026-02-13 16:48:15 - preference_guided_diffusion - INFO - Creating data loaders...
+2026-02-13 16:48:15 - preference_guided_diffusion - INFO - Loading Conceptual Captions train split...
+2026-02-13 16:48:20 - preference_guided_diffusion - INFO - Loaded 10000 samples
+2026-02-13 16:48:20 - preference_guided_diffusion - INFO - Loading Conceptual Captions validation split...
+2026-02-13 16:48:20 - preference_guided_diffusion - INFO - Loaded 1000 samples
+2026-02-13 16:48:20 - preference_guided_diffusion - INFO - Train batches: 625, Val batches: 63
+2026-02-13 16:48:20 - preference_guided_diffusion - INFO - Creating model...
+2026-02-13 16:48:20 - preference_guided_diffusion - INFO - Model parameters: 23,902,148
+2026-02-13 16:48:20 - preference_guided_diffusion - INFO - Preference guidance: True
+2026-02-13 16:48:20 - preference_guided_diffusion - INFO - Learning rate scheduler: CosineAnnealingLR
+2026-02-13 16:48:20 - preference_guided_diffusion - INFO - Trainer initialized. Device: cuda, AMP: True
+2026-02-13 16:48:20 - preference_guided_diffusion - INFO - Starting training...
+2026-02-13 16:48:20 - preference_guided_diffusion - INFO - Starting training for 100 epochs
+2026-02-13 16:54:07 - preference_guided_diffusion - INFO - Epoch 0: train_loss=0.3296, val_loss=0.2593, lr=0.000100
+2026-02-13 16:54:07 - preference_guided_diffusion - INFO - New best validation loss: 0.2593
+2026-02-13 16:54:07 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 16:54:07 - preference_guided_diffusion - INFO - Saved best checkpoint to checkpoints/best.pt
+2026-02-13 16:59:52 - preference_guided_diffusion - INFO - Epoch 1: train_loss=0.2317, val_loss=0.2410, lr=0.000100
+2026-02-13 16:59:52 - preference_guided_diffusion - INFO - New best validation loss: 0.2410
+2026-02-13 16:59:52 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 16:59:52 - preference_guided_diffusion - INFO - Saved best checkpoint to checkpoints/best.pt
+2026-02-13 17:05:32 - preference_guided_diffusion - INFO - Epoch 2: train_loss=0.2347, val_loss=0.2531, lr=0.000100
+2026-02-13 17:05:32 - preference_guided_diffusion - INFO - No improvement for 1 epochs (patience: 10)
+2026-02-13 17:05:32 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 17:11:18 - preference_guided_diffusion - INFO - Epoch 3: train_loss=0.2348, val_loss=0.2293, lr=0.000100
+2026-02-13 17:11:18 - preference_guided_diffusion - INFO - New best validation loss: 0.2293
+2026-02-13 17:11:18 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 17:11:18 - preference_guided_diffusion - INFO - Saved best checkpoint to checkpoints/best.pt
+2026-02-13 17:17:06 - preference_guided_diffusion - INFO - Epoch 4: train_loss=0.2367, val_loss=0.2135, lr=0.000100
+2026-02-13 17:17:06 - preference_guided_diffusion - INFO - New best validation loss: 0.2135
+2026-02-13 17:17:06 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 17:17:06 - preference_guided_diffusion - INFO - Saved best checkpoint to checkpoints/best.pt
+2026-02-13 17:22:48 - preference_guided_diffusion - INFO - Epoch 5: train_loss=0.2295, val_loss=0.2308, lr=0.000099
+2026-02-13 17:22:48 - preference_guided_diffusion - INFO - No improvement for 1 epochs (patience: 10)
+2026-02-13 17:22:48 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 17:28:36 - preference_guided_diffusion - INFO - Epoch 6: train_loss=0.2255, val_loss=0.2393, lr=0.000099
+2026-02-13 17:28:36 - preference_guided_diffusion - INFO - No improvement for 2 epochs (patience: 10)
+2026-02-13 17:28:36 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 17:34:21 - preference_guided_diffusion - INFO - Epoch 7: train_loss=0.2185, val_loss=0.2110, lr=0.000099
+2026-02-13 17:34:21 - preference_guided_diffusion - INFO - New best validation loss: 0.2110
+2026-02-13 17:34:21 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 17:34:21 - preference_guided_diffusion - INFO - Saved best checkpoint to checkpoints/best.pt
+2026-02-13 17:40:07 - preference_guided_diffusion - INFO - Epoch 8: train_loss=0.2188, val_loss=0.2194, lr=0.000098
+2026-02-13 17:40:07 - preference_guided_diffusion - INFO - No improvement for 1 epochs (patience: 10)
+2026-02-13 17:40:08 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 17:45:54 - preference_guided_diffusion - INFO - Epoch 9: train_loss=0.2277, val_loss=0.2171, lr=0.000098
+2026-02-13 17:45:54 - preference_guided_diffusion - INFO - No improvement for 2 epochs (patience: 10)
+2026-02-13 17:45:54 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 17:51:36 - preference_guided_diffusion - INFO - Epoch 10: train_loss=0.2228, val_loss=0.2213, lr=0.000098
+2026-02-13 17:51:36 - preference_guided_diffusion - INFO - No improvement for 3 epochs (patience: 10)
+2026-02-13 17:51:36 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 17:57:20 - preference_guided_diffusion - INFO - Epoch 11: train_loss=0.2193, val_loss=0.2271, lr=0.000097
+2026-02-13 17:57:20 - preference_guided_diffusion - INFO - No improvement for 4 epochs (patience: 10)
+2026-02-13 17:57:20 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 18:03:08 - preference_guided_diffusion - INFO - Epoch 12: train_loss=0.2188, val_loss=0.2226, lr=0.000097
+2026-02-13 18:03:08 - preference_guided_diffusion - INFO - No improvement for 5 epochs (patience: 10)
+2026-02-13 18:03:08 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 18:08:54 - preference_guided_diffusion - INFO - Epoch 13: train_loss=0.2200, val_loss=0.2237, lr=0.000096
+2026-02-13 18:08:54 - preference_guided_diffusion - INFO - No improvement for 6 epochs (patience: 10)
+2026-02-13 18:08:54 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 18:14:42 - preference_guided_diffusion - INFO - Epoch 14: train_loss=0.2278, val_loss=0.2322, lr=0.000095
+2026-02-13 18:14:42 - preference_guided_diffusion - INFO - No improvement for 7 epochs (patience: 10)
+2026-02-13 18:14:42 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 18:20:30 - preference_guided_diffusion - INFO - Epoch 15: train_loss=0.2246, val_loss=0.2178, lr=0.000095
+2026-02-13 18:20:30 - preference_guided_diffusion - INFO - No improvement for 8 epochs (patience: 10)
+2026-02-13 18:20:30 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 18:26:18 - preference_guided_diffusion - INFO - Epoch 16: train_loss=0.2222, val_loss=0.2316, lr=0.000094
+2026-02-13 18:26:18 - preference_guided_diffusion - INFO - No improvement for 9 epochs (patience: 10)
+2026-02-13 18:26:19 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 18:32:05 - preference_guided_diffusion - INFO - Epoch 17: train_loss=0.2284, val_loss=0.2357, lr=0.000093
+2026-02-13 18:32:05 - preference_guided_diffusion - INFO - No improvement for 10 epochs (patience: 10)
+2026-02-13 18:32:05 - preference_guided_diffusion - INFO - Saved checkpoint to checkpoints/latest.pt
+2026-02-13 18:32:05 - preference_guided_diffusion - INFO - Early stopping triggered
+2026-02-13 18:32:05 - preference_guided_diffusion - INFO - Training completed
+2026-02-13 18:32:05 - preference_guided_diffusion - INFO - Training history saved to results/training_history.json
+2026-02-13 18:32:06 - preference_guided_diffusion - INFO - Plotting training curves...
+2026-02-13 18:32:06 - preference_guided_diffusion - INFO - Saved training curves to results/training_curves.png
+2026-02-13 18:32:06 - preference_guided_diffusion - WARNING - Failed to plot training curves: [Errno 13] Permission denied: '/media/alireza/D29856C39856A62F'
+2026-02-13 18:32:06 - preference_guided_diffusion - INFO - Training completed successfully!
+2026-02-13 18:32:06 - preference_guided_diffusion - INFO - Final validation loss: 0.2357
